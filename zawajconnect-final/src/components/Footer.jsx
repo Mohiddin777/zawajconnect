@@ -1,0 +1,1 @@
+export default function Footer(){return (<footer className="bg-white mt-8 border-t"><div className="container px-4 py-6 text-sm text-gray-600">© {new Date().getFullYear()} Zawaj Connect — All rights reserved.</div></footer>)}

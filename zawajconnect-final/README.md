@@ -1,0 +1,1 @@
+Zawaj Connect - Final (Editable Price + Webhook)\n\nServer uses SERVICE_ACCOUNT_PATH to initialize Firebase Admin and will create users on Stripe webhook.\nPlace service account JSON in the server folder and set SERVICE_ACCOUNT_PATH env var.\n
